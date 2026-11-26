@@ -1,9 +1,9 @@
 # CO1 Java Assignment 1
 ## Campus Smart-Parking System
 
-**Student Name:** [Enter your name]  
-**Register Number:** [Enter your register number]  
-**GitHub Link:** [Paste your repository link]  
+**Student Name:** Kadhirezhilan. D 
+**Register Number:** 192511228  
+**GitHub Link:** https://github.com/Kadhirezhilan/CSA0901_192511228_Assignment01.git
 **Java Version:** JDK 8 or later
 
 > This is a simple student-level explanation. Read the answers, run the programs, and make sure you can explain them during the viva.
